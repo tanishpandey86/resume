@@ -26,7 +26,7 @@ AI-powered real-time Personal Protective Equipment (PPE) compliance detection sy
 
 **Tech Stack:** Python, YOLOv8, OpenCV, FastAPI, React, Vite, Tailwind CSS.
 
-🔗 [View Project](YOUR_PPE_PROJECT_REPOSITORY_URL)
+🔗 [View Project](https://github.com/tanishpandey86/PEE_kit_detection)
 
 ### 2. PDF Q&A – Local RAG System
 A full-stack Retrieval-Augmented Generation application that answers questions from uploaded PDF documents with source-page citations.
@@ -40,7 +40,7 @@ A full-stack Retrieval-Augmented Generation application that answers questions f
 
 **Tech Stack:** Python, FastAPI, React, ChromaDB, Ollama, Gemma 4, EmbeddingGemma.
 
-🔗 [View Project](YOUR_RAG_PROJECT_REPOSITORY_URL)
+🔗 [View Project](https://github.com/tanishpandey86/local-pdf-rag)
 
 ---
 
